@@ -25,6 +25,14 @@ int main(){
 		    }while(arr[i][j] > 1000 || arr[i][j]<-1000);
 		}
 	}
+	printf("\n");
+	printf("\n------------------\n");
+	for(i=0; i<n ; i++){
+		for(j=0; j<n ; j++){
+	        printf("%4d  |", arr[i][j]);
+	    }
+	    printf("\n------------------\n");
+	}
 	
 	for(i=0; i<n ; i++){
 		for(j=i; j<n ; j++){
